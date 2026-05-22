@@ -1,0 +1,42 @@
+src/main/java/io/github/hectorvent/floci/services/cognito/CognitoService.java
+  h_bb91a76e3646ab 1063-1064
+  s_b2f79e16b34b54::t_307f9835244ea7 1043-1045
+  s_b2f79e16b34b54::t_b9cf9f3bec0073 1052-1062,1065-1071
+src/test/java/io/github/hectorvent/floci/services/cognito/CognitoIntegrationTest.java
+  s_be14bd2cb52698::t_43d9fca54bf0ea 59-67,85,88-90
+  s_be14bd2cb52698::t_58d25339f0de0d 680,687,689,694,696,698,704-706,708-715,717,720,722,724,726-738,746,748,751,753
+  s_be14bd2cb52698::t_baac9430077d12 202-203
+  s_b2f79e16b34b54::t_c13bc38f026413 699
+  s_b2f79e16b34b54::t_72ccfeccf33f24 676-677,681-686,688,690-691,695,697,716,718-719,721,723,725,739-745,747,749-750,752,754-756
+  h_bb91a76e3646ab 33,86-87,692-693,700-703,707
+  s_be14bd2cb52698::t_c3eb657da9caa8 678-679
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "076dfc1e19f727e1ed997c9077c4eba123ee5625",
+  "prompts": {},
+  "humans": {
+    "h_bb91a76e3646ab": {
+      "author": "Matt Lloyd <matt@wealthvector.com>"
+    }
+  },
+  "sessions": {
+    "s_b2f79e16b34b54": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "47f89002-0737-4665-b74d-199e3142ffe0",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Matt Lloyd <matt@wealthvector.com>"
+    },
+    "s_be14bd2cb52698": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4f267bf0-e125-4d51-8cef-23f2bb82c981",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": null
+    }
+  }
+}
